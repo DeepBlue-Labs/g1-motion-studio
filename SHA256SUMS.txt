@@ -1,0 +1,2 @@
+d712ee98159075a1fcfb2aa33d6636c3a7b109107ebab3038d2b129fdaa85739  G1-Studio-Windows-x64-v1.1.0-preview.1.zip
+3694815c961f05cf67d207853bfa70e474ca891b749951bddebee764d5fe6b90  G1-Studio-Ubuntu-x64-v1.1.0-preview.1.tar.gz
